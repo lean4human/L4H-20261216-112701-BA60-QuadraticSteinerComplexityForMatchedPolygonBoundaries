@@ -12,20 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "b247ed36e3b802c12e6167c52cb89d3e5f4f1657663d9f9f6ed4be1a37e3731d",
-      "source": {
-        "revision": "a6d164883af478c88dd691b3f50dcad99ee025c7",
-        "path": "README.md",
-        "sha256": "f656c33a1ba8b333a74ece1a8b45220bb26cd9b9920643b660018056140585fe",
-        "authors": [
-          "Boris Aronov",
-          "Raimund Seidel",
-          "Diane Souvaine"
-        ],
-        "locator": "Problem 38, Partial and Related Results, fixed boundary polygons and quadratic Steiner complexity",
-        "prior_credit": "The Open Problems Project cites the polygon bounds of Boris Aronov, Raimund Seidel and Diane Souvaine."
-      },
       "reading": {
         "en": {
           "statement": "For two simple polygons with $n$ vertices each and a fixed boundary correspondence, at most $C n^2$ additional interior vertices per polygon suffice for compatible triangulations, for some absolute constant $C$. For arbitrarily large $n$ there are pairs for which every such triangulation needs at least $n^2/D$ added vertices per polygon for a fixed positive $D$.",
@@ -37,7 +23,45 @@
           "title": "边界配对固定的简单多边形所需新增点数的二次界",
           "value": "这项结果同时给出对所有编号多边形有效的保证和同阶的最坏情形下界。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Zero added points are allowed. The wrap from the last vertex to the first is included. The lower bound is required for unbounded sizes.",
+        "correspondence": {
+          "conclusion": "One absolute upper bound works for every pair. A second constant provides an unbounded family of lower bound examples.",
+          "correspondence": "Common sum type labels separate original corners from added points. A shared triangle family uses the prescribed corner labels and leaves the new positions free. The constants may be rounded up to positive integers in the upper bound and lower bound denominator.",
+          "definitions": "A mesh covers its region exactly with nondegenerate closed triangles. All labels occur. Triangles intersect exactly in the convex hull of their shared labels. A common family of triples therefore identifies every face. Two distinct boundary segments meet only at common endpoints. The boundary is exactly their cyclic union.",
+          "hypotheses": "Boundary vertices with the same cyclic index correspond. The straight boundary cycle has no self intersections. A common list of triangular faces must cover each closed polygon with all added vertices strictly inside.",
+          "reviewer": "site-review-sJ-vPcpqmmdBTdojTLbZvXh2GH0tfq7Nf3QqIyLkoSs",
+          "scope": "Steiner costs count vertices per polygon. The polygon itself is covered, including possible nonconvex portions.",
+          "source_statement": "For two simple polygons with $n$ vertices each and a fixed boundary correspondence, at most $C n^2$ additional interior vertices per polygon suffice for compatible triangulations, for some absolute constant $C$. For arbitrarily large $n$ there are pairs for which every such triangulation needs at least $n^2/D$ added vertices per polygon for a fixed positive $D$."
+        },
+        "dependencies": "Mathlib convex hull and finite cardinality. The metric topology of the plane gives compactness, interior and frontier. The Jordan curve property identifies the compact region with the bounded side together with its boundary.",
+        "domains": "Two compact planar regions with nonempty interiors bounded by simple cycles on the same finite index set, with at least three corners.",
+        "evidence": {
+          "audit_sha256": "9c37a528c99151b922e9d94eb5200ef393348a016eebb0d4064f59c3ab18d5b7",
+          "owner_pull_request": 1,
+          "proposal_sha256": "05630fa0b8172bceba0cdd8b9a4a4880956bb1a9077e66a98fc589eb54e15c7b"
+        },
+        "nonvacuity": "Two triangles with matched labels admit one common face and need no added points. The lower bound is existential over other pairs.",
+        "preparer": "site-publication-a6d164883af478c88dd691b3f50dcad99ee025c7",
+        "reviewer": "site-review-sJ-vPcpqmmdBTdojTLbZvXh2GH0tfq7Nf3QqIyLkoSs",
+        "source_sha256": "f656c33a1ba8b333a74ece1a8b45220bb26cd9b9920643b660018056140585fe",
+        "target_digest": "b247ed36e3b802c12e6167c52cb89d3e5f4f1657663d9f9f6ed4be1a37e3731d"
+      },
+      "source": {
+        "authors": [
+          "Boris Aronov",
+          "Raimund Seidel",
+          "Diane Souvaine"
+        ],
+        "locator": "Problem 38, Partial and Related Results, fixed boundary polygons and quadratic Steiner complexity",
+        "path": "README.md",
+        "prior_credit": "The Open Problems Project cites the polygon bounds of Boris Aronov, Raimund Seidel and Diane Souvaine.",
+        "revision": "a6d164883af478c88dd691b3f50dcad99ee025c7",
+        "sha256": "f656c33a1ba8b333a74ece1a8b45220bb26cd9b9920643b660018056140585fe"
+      },
+      "state": "ready",
+      "target_digest": "b247ed36e3b802c12e6167c52cb89d3e5f4f1657663d9f9f6ed4be1a37e3731d"
     }
   }
 }
