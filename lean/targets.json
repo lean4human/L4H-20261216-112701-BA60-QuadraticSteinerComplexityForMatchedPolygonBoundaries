@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-112701-BA60-QuadraticSteinerComplexityForMatchedPolygonBoundaries",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "b247ed36e3b802c12e6167c52cb89d3e5f4f1657663d9f9f6ed4be1a37e3731d",
+      "source": {
+        "revision": "a6d164883af478c88dd691b3f50dcad99ee025c7",
+        "path": "README.md",
+        "sha256": "f656c33a1ba8b333a74ece1a8b45220bb26cd9b9920643b660018056140585fe",
+        "authors": [
+          "Boris Aronov",
+          "Raimund Seidel",
+          "Diane Souvaine"
+        ],
+        "locator": "Problem 38, Partial and Related Results, fixed boundary polygons and quadratic Steiner complexity",
+        "prior_credit": "The Open Problems Project cites the polygon bounds of Boris Aronov, Raimund Seidel and Diane Souvaine."
+      },
+      "reading": {
+        "en": {
+          "statement": "For two simple polygons with $n$ vertices each and a fixed boundary correspondence, at most $C n^2$ additional interior vertices per polygon suffice for compatible triangulations, for some absolute constant $C$. For arbitrarily large $n$ there are pairs for which every such triangulation needs at least $n^2/D$ added vertices per polygon for a fixed positive $D$.",
+          "title": "Quadratic Steiner complexity for matched simple polygon boundaries",
+          "value": "This pairs a guarantee for all labelled polygons with a worst case obstruction of the same order."
+        },
+        "zh": {
+          "statement": "两个简单多边形各有 $n$ 个顶点，且边界对应已给定。存在绝对常数 $C$，每个多边形在内部增加至多 $C n^2$ 个点就能得到兼容三角剖分。又存在固定正数 $D$ 和任意大的 $n$，使某些这样的多边形对无论如何剖分，每个都至少要增加 $n^2/D$ 个点。",
+          "title": "边界配对固定的简单多边形所需新增点数的二次界",
+          "value": "这项结果同时给出对所有编号多边形有效的保证和同阶的最坏情形下界。"
+        }
+      }
+    }
+  }
 }
