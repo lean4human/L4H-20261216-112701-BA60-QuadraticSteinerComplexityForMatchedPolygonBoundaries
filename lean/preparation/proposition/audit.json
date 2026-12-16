@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Three paired corners require zero additional interior points.",
+      "clause": "boundary",
+      "conclusion": "The numbered corners in Aronov, Seidel and Souvaine stay paired. Section 2 gives the construction and Section 4 forces a quadratic number in the worst case.",
+      "definitions": "A compact region with this simple frontier and nonempty interior fills the bounded component.",
+      "dependencies": "The common labeled triangles cover each region and intersections equal the hulls of the shared labels.",
+      "hypotheses": "The cyclic boundary is simple and both polygon interiors are nonempty.",
+      "nonvacuity": "A convex polygon with all labels on its boundary admits a triangulation by a fan from one corner.",
+      "quantifiers": "One upper constant serves all pairs and one lower constant serves arbitrarily large sizes.",
+      "scope_and_credit": "The Open Problems Project cites the polygon bounds of Boris Aronov, Raimund Seidel and Diane Souvaine.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Three paired corners require zero additional interior points.",
+      "clause": "upper",
+      "conclusion": "The numbered corners in Aronov, Seidel and Souvaine stay paired. Section 2 gives the construction and Section 4 forces a quadratic number in the worst case.",
+      "definitions": "A single natural coefficient bounds the number of paired interior additions for all sizes.",
+      "dependencies": "The common labeled triangles cover each region and intersections equal the hulls of the shared labels.",
+      "hypotheses": "The cyclic boundary is simple and both polygon interiors are nonempty.",
+      "nonvacuity": "A convex polygon with all labels on its boundary admits a triangulation by a fan from one corner.",
+      "quantifiers": "One upper constant serves all pairs and one lower constant serves arbitrarily large sizes.",
+      "scope_and_credit": "The Open Problems Project cites the polygon bounds of Boris Aronov, Raimund Seidel and Diane Souvaine.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Three paired corners require zero additional interior points.",
+      "clause": "sizes",
+      "conclusion": "The numbered corners in Aronov, Seidel and Souvaine stay paired. Section 2 gives the construction and Section 4 forces a quadratic number in the worst case.",
+      "definitions": "For each lower size limit there is a potentially larger pair of hard polygons.",
+      "dependencies": "The common labeled triangles cover each region and intersections equal the hulls of the shared labels.",
+      "hypotheses": "The cyclic boundary is simple and both polygon interiors are nonempty.",
+      "nonvacuity": "A convex polygon with all labels on its boundary admits a triangulation by a fan from one corner.",
+      "quantifiers": "One upper constant serves all pairs and one lower constant serves arbitrarily large sizes.",
+      "scope_and_credit": "The Open Problems Project cites the polygon bounds of Boris Aronov, Raimund Seidel and Diane Souvaine.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Three paired corners require zero additional interior points.",
+      "clause": "lower",
+      "conclusion": "The numbered corners in Aronov, Seidel and Souvaine stay paired. Section 2 gives the construction and Section 4 forces a quadratic number in the worst case.",
+      "definitions": "Multiplication by the fixed positive factor expresses the quadratic lower bound for every filling.",
+      "dependencies": "The common labeled triangles cover each region and intersections equal the hulls of the shared labels.",
+      "hypotheses": "The cyclic boundary is simple and both polygon interiors are nonempty.",
+      "nonvacuity": "A convex polygon with all labels on its boundary admits a triangulation by a fan from one corner.",
+      "quantifiers": "One upper constant serves all pairs and one lower constant serves arbitrarily large sizes.",
+      "scope_and_credit": "The Open Problems Project cites the polygon bounds of Boris Aronov, Raimund Seidel and Diane Souvaine.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "05630fa0b8172bceba0cdd8b9a4a4880956bb1a9077e66a98fc589eb54e15c7b",
+  "repository": "lean4human/L4H-20261216-112701-BA60-QuadraticSteinerComplexityForMatchedPolygonBoundaries",
+  "reviewer_operation": "site-review-sJ-vPcpqmmdBTdojTLbZvXh2GH0tfq7Nf3QqIyLkoSs",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The polygon boundary is a simple closed chain by the exact intersection rule. Compactness with nonempty interior and this frontier selects its closed bounded region. The numbered corners in Aronov, Seidel and Souvaine stay paired. Section 2 gives the construction and Section 4 forces a quadratic number in the worst case.",
+  "source_digest": "f656c33a1ba8b333a74ece1a8b45220bb26cd9b9920643b660018056140585fe",
+  "target_id": "proposition"
+}
