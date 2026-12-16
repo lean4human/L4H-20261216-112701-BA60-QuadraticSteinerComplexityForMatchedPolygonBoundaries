@@ -1,0 +1,95 @@
+{
+  "clauses": [
+    {
+      "excerpt": "simple polygons with a fixed boundary correspondence",
+      "id": "boundary",
+      "lean_fragment": "ctPolygon p R → ctPolygon q S →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Steiner points are always sufficient",
+      "id": "upper",
+      "lean_fragment": "∃ k, k ≤ C * n^2 ∧ ctFill p q R S k",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "sometimes\nnecessary",
+      "id": "sizes",
+      "lean_fragment": "∀ N : ℕ, ∃ n : ℕ, N ≤ n ∧ 3 ≤ n",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$\\Theta(n^2)$",
+      "id": "lower",
+      "lean_fragment": "∀ k, ctFill p q R S k → n^2 ≤ D * k",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-a6d164883af478c88dd691b3f50dcad99ee025c7",
+  "reading": {
+    "en": {
+      "contribution": "This pairs a guarantee for all labelled polygons with a worst case obstruction of the same order.",
+      "credit": "The Open Problems Project cites the polygon bounds of Boris Aronov, Raimund Seidel and Diane Souvaine.",
+      "motivation": "A shared subdivision permits a piecewise linear map that respects the boundary labels.",
+      "statement": "For two simple polygons with $n$ vertices each and a fixed boundary correspondence, at most $C n^2$ additional interior vertices per polygon suffice for compatible triangulations, for some absolute constant $C$. For arbitrarily large $n$ there are pairs for which every such triangulation needs at least $n^2/D$ added vertices per polygon for a fixed positive $D$.",
+      "title": "Quadratic Steiner complexity for matched simple polygon boundaries"
+    },
+    "zh": {
+      "contribution": "这项结果同时给出对所有编号多边形有效的保证和同阶的最坏情形下界。",
+      "credit": "开放问题项目引用了 Boris Aronov、Raimund Seidel 和 Diane Souvaine 对多边形给出的上下界。",
+      "motivation": "共用的剖分结构可给出保持边界编号的分片线性映射。",
+      "statement": "两个简单多边形各有 $n$ 个顶点，且边界对应已给定。存在绝对常数 $C$，每个多边形在内部增加至多 $C n^2$ 个点就能得到兼容三角剖分。又存在固定正数 $D$ 和任意大的 $n$，使某些这样的多边形对无论如何剖分，每个都至少要增加 $n^2/D$ 个点。",
+      "title": "边界配对固定的简单多边形所需新增点数的二次界"
+    }
+  },
+  "repository": "lean4human/L4H-20261216-112701-BA60-QuadraticSteinerComplexityForMatchedPolygonBoundaries",
+  "review_scope": {
+    "boundary_cases": "Zero added points are allowed. The wrap from the last vertex to the first is included. The lower bound is required for unbounded sizes.",
+    "correspondence": {
+      "conclusion": "One absolute upper bound works for every pair. A second constant provides an unbounded family of lower bound examples.",
+      "correspondence": "Common sum type labels separate original corners from added points. A shared triangle family uses the prescribed corner labels and leaves the new positions free. The constants may be rounded up to positive integers in the upper bound and lower bound denominator.",
+      "definitions": "A mesh covers its region exactly with nondegenerate closed triangles. All labels occur. Triangles intersect exactly in the convex hull of their shared labels. A common family of triples therefore identifies every face. Two distinct boundary segments meet only at common endpoints. The boundary is exactly their cyclic union.",
+      "hypotheses": "Boundary vertices with the same cyclic index correspond. The straight boundary cycle has no self intersections. A common list of triangular faces must cover each closed polygon with all added vertices strictly inside.",
+      "reviewer": "site-review-sJ-vPcpqmmdBTdojTLbZvXh2GH0tfq7Nf3QqIyLkoSs",
+      "scope": "Steiner costs count vertices per polygon. The polygon itself is covered, including possible nonconvex portions.",
+      "source_statement": "For two simple polygons with $n$ vertices each and a fixed boundary correspondence, at most $C n^2$ additional interior vertices per polygon suffice for compatible triangulations, for some absolute constant $C$. For arbitrarily large $n$ there are pairs for which every such triangulation needs at least $n^2/D$ added vertices per polygon for a fixed positive $D$."
+    },
+    "dependencies": "Mathlib convex hull and finite cardinality. The metric topology of the plane gives compactness, interior and frontier. The Jordan curve property identifies the compact region with the bounded side together with its boundary.",
+    "domains": "Two compact planar regions with nonempty interiors bounded by simple cycles on the same finite index set, with at least three corners.",
+    "nonvacuity": "Two triangles with matched labels admit one common face and need no added points. The lower bound is existential over other pairs.",
+    "preparer": "site-publication-a6d164883af478c88dd691b3f50dcad99ee025c7",
+    "reviewer": "site-review-sJ-vPcpqmmdBTdojTLbZvXh2GH0tfq7Nf3QqIyLkoSs",
+    "source_sha256": "f656c33a1ba8b333a74ece1a8b45220bb26cd9b9920643b660018056140585fe",
+    "target_digest": "b247ed36e3b802c12e6167c52cb89d3e5f4f1657663d9f9f6ed4be1a37e3731d"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Boris Aronov",
+      "Raimund Seidel",
+      "Diane Souvaine"
+    ],
+    "locator": "Problem 38, Partial and Related Results, fixed boundary polygons and quadratic Steiner complexity",
+    "path": "README.md",
+    "prior_credit": "The Open Problems Project cites the polygon bounds of Boris Aronov, Raimund Seidel and Diane Souvaine.",
+    "revision": "a6d164883af478c88dd691b3f50dcad99ee025c7",
+    "sha256": "f656c33a1ba8b333a74ece1a8b45220bb26cd9b9920643b660018056140585fe"
+  },
+  "source_digest": "f656c33a1ba8b333a74ece1a8b45220bb26cd9b9920643b660018056140585fe",
+  "sources": {
+    "README.md": {
+      "sha256": "f656c33a1ba8b333a74ece1a8b45220bb26cd9b9920643b660018056140585fe"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Basic.Real.Basic\nimport Mathlib.Analysis.Convex.Hull\nimport Mathlib.Data.Set.Card\nimport Mathlib.Topology.MetricSpace.Basic\nimport Mathlib.Topology.Constructions.SumProd\nimport Mathlib.Topology.Compactness.Compact\n\nabbrev CTPoint := ℝ × ℝ\n\ndef ctDet (a b c : CTPoint) : ℝ :=\n  (b.1 - a.1) * (c.2 - a.2) - (b.2 - a.2) * (c.1 - a.1)\n\ndef ctArea {I : Type} (p : I → CTPoint) (S : Set I) : Set CTPoint :=\n  convexHull ℝ (p '' S)\n\ndef ctMesh {I : Type} (p : I → CTPoint) (R : Set CTPoint) (T : Set (Set I)) : Prop :=\n  Function.Injective p ∧\n  (∀ S ∈ T, ∃ a b c, S = {a,b,c} ∧ ctDet (p a) (p b) (p c) ≠ 0) ∧\n  (∀ i, ∃ S ∈ T, i ∈ S) ∧\n  (∀ x, x ∈ R ↔ ∃ S ∈ T, x ∈ ctArea p S) ∧\n  ∀ S ∈ T, ∀ U ∈ T, ctArea p S ∩ ctArea p U = ctArea p (S ∩ U)\n\ndef ctEdges {n : ℕ} : Set (Set (Fin n)) :=\n  {S | ∃ i j : Fin n, (i.val + 1) % n = j.val ∧ S = {i,j}}\n\ndef ctPolygon {n : ℕ} (p : Fin n → CTPoint) (R : Set CTPoint) : Prop :=\n  Function.Injective p ∧ IsCompact R ∧ (interior R).Nonempty ∧\n  (∀ x, x ∈ frontier R ↔ ∃ E ∈ ctEdges, x ∈ ctArea p E) ∧\n  ∀ E ∈ ctEdges, ∀ F ∈ ctEdges, ctArea p E ∩ ctArea p F = ctArea p (E ∩ F)\n\ndef ctFill {n : ℕ} (p q : Fin n → CTPoint) (R S : Set CTPoint) (k : ℕ) : Prop :=\n  ∃ a b : Fin k → CTPoint,\n    (∀ i, a i ∈ interior R ∧ b i ∈ interior S) ∧\n    ∃ T, ctMesh (Sum.elim p a) R T ∧ ctMesh (Sum.elim q b) S T\n\ndef wishpool_target_prop : Prop :=\n  (∃ C : ℕ, ∀ n : ℕ, 3 ≤ n → ∀ (p q : Fin n → CTPoint) (R S : Set CTPoint),\n    ctPolygon p R → ctPolygon q S → ∃ k, k ≤ C * n^2 ∧ ctFill p q R S k) ∧\n  (∃ D : ℕ, 0 < D ∧ ∀ N : ℕ, ∃ n : ℕ, N ≤ n ∧ 3 ≤ n ∧\n    ∃ (p q : Fin n → CTPoint) (R S : Set CTPoint),\n      ctPolygon p R ∧ ctPolygon q S ∧ ∀ k, ctFill p q R S k → n^2 ≤ D * k)",
+    "state": "preparing",
+    "target_digest": "b247ed36e3b802c12e6167c52cb89d3e5f4f1657663d9f9f6ed4be1a37e3731d"
+  },
+  "target_id": "proposition"
+}
