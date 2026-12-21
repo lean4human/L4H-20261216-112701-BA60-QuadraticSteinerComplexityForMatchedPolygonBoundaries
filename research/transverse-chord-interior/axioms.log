@@ -1,0 +1,2 @@
+'crossing_directions_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'transverse_open_chords_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
